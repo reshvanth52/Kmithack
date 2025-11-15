@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PlanAI - 3D Floorplan MVP</title>
+  <style>
+    body { margin:0; overflow:hidden; font-family:Arial; }
+    #ui {
+      position:absolute; top:12px; left:12px; background:white; padding:10px; border-radius:8px;
+      box-shadow:0 0 10px rgba(0,0,0,0.15); z-index:10;
+    }
+    #status { margin-top:6px; font-size:13px; color:#333; }
+  </style>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="ui">
+    <input type="file" id="fileInput" accept="image/*">
+    <div style="margin-top:8px;">
+      <button id="loadSample">Load sample</button>
+      <button id="clearScene">Clear</button>
+    </div>
+    <div id="status"></div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
